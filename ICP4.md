@@ -10,6 +10,6 @@ After the sensors were sending data to the arduino I was able to send that to ra
 
 Link:  https://youtu.be/064wVbhU5oo
 
-Lastly I got the Raspberry pi to be able to automatically tweet to twitter. The hardest part of this was honestly just waiting for API keys so I could test the code I created. It worked smoother then I thought and it was enjoyable to see myself automating the twitter and see how other twitter bots can work.
+Lastly I got the Raspberry pi to be able to automatically tweet to twitter. The hardest part of this was honestly just waiting for API keys so I could test the code I created. It worked smoother then I thought and it was enjoyable to see myself automating the twitter and see how other twitter bots can work. I am happy to be able to get the camera to also work and get it where I could get it to send photos to twitter automatically over time. 
 
-Link: https://youtu.be/xHV1FWx6RTM
+Link:   https://youtu.be/GrNMf617ORY
